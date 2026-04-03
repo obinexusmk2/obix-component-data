@@ -1,0 +1,34 @@
+{
+  "name": "@obinexusltd/obix-component-data",
+  "version": "0.1.0",
+  "description": "OBIX Data Components — Table, Accordion (part of the Heart/Soul UI/UX SDK)",
+  "type": "module",
+  "license": "MIT",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@obinexusltd/obix": "^0.1.0"
+  },
+  "peerDependencies": {
+    "@obinexusltd/obix-sdk-core": "^0.1.0"
+  },
+  "peerDependenciesMeta": {
+    "@obinexusltd/obix-sdk-core": { "optional": true }
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "vitest": "^4.1.0",
+    "jsdom": "^28.1.0"
+  }
+}
